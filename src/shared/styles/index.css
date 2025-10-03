@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: #1a1a1a;
+  --color-foreground: #a6a6a6;
+
+  --color-primary: #34c759;
+  --color-mute: #303030;
+  --color-dark-gray: #252525;
+  --color-ligt-gray: #737373;
+}
+
+@layer utilities {
+  .container {
+    @apply mx-auto max-w-[1142px] px-4;
+  }
+}
